@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "updated": "2026-12-31",
+  "settings": {
+    "title": "EagleSoft",
+    "intro": "Каталог авторских разработок",
+    "description": "Программы и утилиты автора. Выбирайте подходящую версию, узнавайте подробности и скачивайте без регистрации.",
+    "showFeatured": true,
+    "showCategories": true,
+    "showPlatforms": true,
+    "showChecksum": true
+  },
+  "categories": [
+    {
+      "id": "tools",
+      "name": "Утилиты",
+      "visible": true
+    },
+    {
+      "id": "utilities",
+      "name": "Продуктивность",
+      "visible": true
+    },
+    {
+      "id": "games",
+      "name": "Игровые инструменты",
+      "visible": true
+    },
+    {
+      "id": "other",
+      "name": "Другое",
+      "visible": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "all",
+      "name": "Все разработки",
+      "categoryIds": [],
+      "visible": true
+    },
+    {
+      "id": "tools",
+      "name": "Утилиты",
+      "categoryIds": [
+        "tools"
+      ],
+      "visible": true
+    }
+  ],
+  "products": [
+    {
+      "id": "demo-file",
+      "title": "Проверка скачивания",
+      "description": "Безопасный текстовый пример: проверяет загрузку файла и SHA-256. Это не готовая программа и не реальная авторская разработка.",
+      "category": "tools",
+      "platform": "Любая",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "requirements": "Любой текстовый редактор",
+      "notes": "Демонстрационная версия. Проверка загрузки и контрольной суммы.",
+      "url": "https://github.com/eagle991/eaglesoft/releases/download/demo-v1/eaglesoft-demo.txt",
+      "filename": "eaglesoft-demo.txt",
+      "size": 313,
+      "sha256": "399c723c5a7b1f2a56eb874ff0e876042adfb00977c07d231f910815a134f4de",
+      "format": "TXT",
+      "featured": true,
+      "visible": true,
+      "demo": true
+    }
+  ]
+}
