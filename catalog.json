@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "settings": {
     "title": "EagleSoft",
     "intro": "Каталог авторских разработок",
@@ -8,7 +8,8 @@
     "showFeatured": true,
     "showCategories": true,
     "showPlatforms": true,
-    "showChecksum": true
+    "showChecksum": true,
+    "showPersonalRatings": true
   },
   "categories": [
     {
